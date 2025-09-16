@@ -1,0 +1,34 @@
+I want to segment the kidney and tumor region from a CT image of whole abdomen. That is I want to do semantic segmentation.
+
+The dataset i am using is of KITS-19 dataset. In this dataset there are given the main CT image and mask where kidney is labelled as 1 and tumor is labelled as 2.
+
+the dataset structure of KITS-19 structure is as follows
+kits19/
+│── data/
+│   ├── case_00000/
+│   │   ├── imaging.nii.gz
+│   │   ├── segmentation.nii.gz
+│   ├── case_00001/
+│   │   ├── imaging.nii.gz
+│   │   ├── segmentation.nii.gz
+│   ├── case_00002/
+│   │   ├── imaging.nii.gz
+│   │   ├── segmentation.nii.gz
+│   └── ...
+│
+│── kits.json   (metadata file for all cases)
+
+The papers I have been following are:
+1)Tumorous kidney segmentation in abdominal CT images using active contour and 3D‑UNet(paper-2)
+2)A TRIPLE-STAGE SELF-GUIDED NETWORK FOR KIDNEY TUMOR SEGMENTATION(paper-7)
+3) Automatic Segmentation of Kidneys and Kidney Tumors: The KiTS19 International Challenge(paper-11)
+4)Acascading approach using se-resnext, resnet and feature pyramid network for kidney tumor segmentation(paper-14)
+5) Kidney Tumor Segmentation Using Two-Stage Bottleneck Block Architecture(paper-15)
+
+My main target is to get better dice result in case of tumor segmentation.That is the test dice of the tumor segmentation result should be more than 90% if possible. it can be used by existing model, pretrained model or any other custom model what ever is it. but the dice of tumor should be high this is my simple criteria.
+
+I want a full python code cell by cell which i can implement in Kaggle as i don't have much RAM and GPU facility in my PC. The code should be of segmenting the kidney region and tumor region from the kits 19 dataset. In the result section i want the following things:
+1) training vs validation loss curve along epoch for both kidney and tumor
+2)training vs validation dice score curve along epoch for both kidney and tumor
+3) the images of raw image, their corresponding ground truth and predicted image from the model.
+4) test result of kidney dice, tumor dice, kidney IOU, tumor IOU, kidney sensitivity, tumor sensitivity, kidney specificity, tumor specificity.
